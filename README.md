@@ -1,0 +1,2 @@
+# Baozi Store
+Requisitos: Java 17+, Maven 3.9+, Postman. Na pasta do projeto execute `mvn spring-boot:run` (ou abra o pom.xml no IntelliJ e execute BaoziApplication). Banco H2 local criado automaticamente. Importe Baozi.postman_collection.json no Postman, edite a variável ru e execute as 12 requisições na ordem apresentada. Capture cada tela com método, URL, corpo e status. Exclusões: pedido, produto, cliente. Publique o código em um repositório GitHub e inclua o link no relatório. Não publique a pasta data. Código não compilado neste ambiente por ausência de Maven.
